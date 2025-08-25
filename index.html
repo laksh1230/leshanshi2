@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laksh-Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<style>
+    
+     @layer utilities {
+      .fade-up { opacity: 0; transform: translateY(2rem); }
+      .animate-fadeUp { opacity: 1; transform: translateY(0); transition: all .7s ease-out; }
+    }
+</style>
+
+<body class="bg-black text-white scroll-smooth">
+
+    <header class=" bg-gradient-to-r from-blue-900 to-blue-500 flex justify-between items-center m-0 sticky top-0 z-10 bg-">
+        <h1 class="text-white text-2xl">MY PORTFOLIO PROFILE</h1>
+        <nav class="bg-gradient-to-r from-blue-900 to-blue-500 text-white p-4 flex justify-between gap-20">
+            <a href="#home" class="hover:underline">Home</a>
+            <a href="#about" class="hover:underline">About</a>
+            <a href="#projects" class="hover:underline">Projects</a>
+            <a href="#contact" class="hover:underline">Contact</a>
+            <a href="#resume" class="hover:underline">Resume</a>
+        </nav>
+    </header>
+
+    <section id="home" class=" bg-gradient-to-r from-indigo-200 via-purple-200 to-pink-200 text-gray-800 h-screen flex items-center justify-center text-center pt-24 px-4">
+    <div>
+      <h2 class="text-4xl md:text-6xl font-bold">Hii, I'm <span class="text-indigo-600">Laksh Sonwane</span></h2>
+      <p class="text-xl mt-4 typewriter text-gray-700" id="typing-text"></p>
+      <br>
+      <div class="text-4xl">
+        <i class="fa-brands fa-whatsapp hover:scale-110 transition"></i>
+      <i class="fa-brands fa-instagram hover:scale-110 transition"></i>
+      <i class="fa-brands fa-facebook hover:scale-110 transition"></i>
+      <i class="fa-brands fa-linkedin hover:scale-110 transition"></i>
+      </div>
+    </div>
+      
+                
+            
+  </section>
+    <br>
+    
+
+    
+        
+
+
+        
+        <section id="projects" class="py-20 bg-black bg-gray-900 fade-up">
+            <div class="max-w-6xl mx-auto px-6">
+                <h2 class="text-3xl font-semibold text-center mb-12 text-indigo-600">My Projects</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition p-6 text-center">
+                        <h3 class="text-xl font-bold mb-2 text-indigo-500">Creative Landing Page</h3>
+                        <p class=" text-base font-poppins font-light tracking-tight text-gray-600">Responsive, animated landing page with smooth UX.</p>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition p-6 text-center">
+                        <h3 class="text-xl font-bold mb-2 text-indigo-500">JavaScript To-Do App</h3>
+                        <p class=" text-base font-poppins font-light tracking-tight text-gray-600">Track tasks in local storage with sleek design.</p>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition p-6 text-center">
+                        <h3 class="text-xl font-bold mb-2 text-indigo-500">Animated Portfolio</h3>
+                        <p class=" text-base font-poppins font-light tracking-tight text-gray-600">Smooth transitions, responsive layout & minimal UI.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="about" class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-semibold mb-6 text-indigo-600">About Me</h2>
+      <p class="text-lg text-gray-700">
+        I'm a creative frontend developer with a passion for clean design and interactive experiences. I build beautiful websites using HTML, CSS, JavaScript, and Tailwind CSS.
+      </p>
+    </div>
+  </section>
+        <section id="resume" class="py-16 text-center bg-gray-700 fade-up">
+            <h2 class="text-gray-400 text-4xl font-bold mb-6">Resume</h2>
+            <a href="Resume.pdf" download
+                class="inline-block bg-blue-600 hover:bg-blue-500 text-white text-2xl py-4 px-8 rounded-lg shadow-lg hover:scale-105 transition duration-300">
+                Download My Resume
+            </a>
+        </section>
+        <section class="bg-black text-white py-12 px-6">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-6">Contact Me</h2>
+    <p class="text-gray-400 mb-8">Feel free to reach out through any of the methods below!</p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
+      <!-- Phone -->
+      <div class="flex items-start space-x-4">
+        <i class="fas fa-phone-alt text-blue-500 text-xl mt-1"></i>
+        <div>
+          <h4 class="text-lg font-semibold">Phone</h4>
+         <a href="tel:+91 9399000480" class="text-gray-400">+91 9399000480</a>
+        </div>
+      </div>
+
+      <!-- Email -->
+      <div class="flex items-start space-x-4">
+        <i class="fas fa-envelope text-blue-500 text-xl mt-1"></i>
+        <div>
+          <h4 class="text-lg font-semibold">Email</h4>
+          <a href="mailto:lakshsonwane06@gmail.com" class="text-gray-400">lakshsonwane06@gmail.com</a>
+        </div>
+      </div>
+
+      <!-- Location -->
+      <div class="flex items-start space-x-4">
+        <i class="fas fa-map-marker-alt text-blue-500 text-xl mt-1"></i>
+        <div>
+          <h4 class="text-lg font-semibold">Location</h4>
+          <p class="text-gray-400">Balaghat, India</p>
+        </div>
+      </div>
+
+      <!-- Social -->
+      <div class="flex items-start space-x-4">
+        <i class="fas fa-share-alt text-blue-500 text-xl mt-1"></i>
+        <div>
+          <h4 class="text-lg font-semibold">Social</h4>
+          <div class="flex space-x-4 text-gray-400 mt-1">
+            <a href="https://facebook.com/yourprofile" target="_blank"><i class="fab fa-facebook text-xl hover:text-white"></i></a>
+            <a href="https://twitter.com/yourhandle" target="_blank"><i class="fab fa-twitter text-xl hover:text-white"></i></a>
+            <a href="https://linkedin.com/in/yourname" target="_blank"><i class="fab fa-linkedin text-xl hover:text-white"></i></a>
+            <a href="https://github.com/yourusername" target="_blank"><i class="fab fa-github text-xl hover:text-white"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+        <section id="contact" class="py-16 bg-gray-900 fade-up">
+            <h2 class="text-4xl font-bold text-center mb-8">Get in Touch</h2>
+            <form id="contact-form" class="max-w-md mx-auto space-y-4">
+                <input type="text" name="name" placeholder="Your Name"
+                    class="w-full p-3 rounded bg-gray-800 focus:bg-gray-700 focus:outline-none transition" />
+                <input type="email" name="email" placeholder="Email"
+                    class="w-full p-3 rounded bg-gray-800 focus:bg-gray-700 focus:outline-none transition" />
+                <textarea name="message" placeholder="Message"
+                    class="w-full p-3 rounded bg-gray-800 focus:bg-gray-700 focus:outline-none transition h-32"></textarea>
+                <button type="submit"
+                    class="bg-indigo-600 hover:bg-indigo-500 text-white font-semibold py-3 px-6 rounded shadow hover:scale-105 transition duration-300">
+                    Send Message
+                </button>
+            </form>
+
+        </section>
+       
+        <footer class="bg-gray-800 text-gray-300 py-8 text-center">
+            &copy; 2025 Laksh Sonwane – All rights reserved
+        </footer>
+
+
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const observer = new IntersectionObserver(entries => {
+                    entries.forEach(e => {
+                        if (e.isIntersecting) {
+                            e.target.classList.add('animate-fadeUp');
+                            observer.unobserve(e.target);
+                        }
+                    });
+                }, { threshold: 0.1 });
+                document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+                document.getElementById('contact-form').addEventListener('submit', e => {
+                    e.preventDefault();
+                    alert('Thank you for your message!');
+                    e.target.reset();
+                });
+            });
+             const textEl = document.getElementById("typing-text");
+    const words = ["Frontend Developer" , "Creative Coder"];
+    let wordIndex = 0;
+    let charIndex = 0;
+    let currentWord = "";
+    let isDeleting = false;
+
+    function typeEffect() {
+      currentWord = words[wordIndex];
+      const visible = isDeleting
+        ? currentWord.substring(0, charIndex--)
+        : currentWord.substring(0, charIndex++);
+
+      textEl.textContent = visible;
+
+      if (!isDeleting && charIndex === currentWord.length + 1) {
+        isDeleting = true;
+        setTimeout(typeEffect, 1000);
+      } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+        setTimeout(typeEffect, 500);
+      } else {
+        setTimeout(typeEffect, isDeleting ? 50 : 100);
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", typeEffect);
+
+    module.exports = {
+  theme: {
+    extend: {
+      fontFamily: {
+        poppins: ['Poppins', 'sans-serif'],
+        playfair: ['Playfair Display', 'serif'],
+      },
+    },
+  },
+  plugins: [],
+};
+
+        </script>
+</body>
+</html>
